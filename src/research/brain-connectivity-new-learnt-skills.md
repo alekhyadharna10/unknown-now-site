@@ -5,11 +5,15 @@ date: 2024-07-20
 displayDate: "July 20, 2024"
 author: "Akshaya Ganji, Aamuktha Yalamanchili"
 summary: "A study examining how brain connectivity changes when learning a new skill across different age and ethnic groups, using survey data collected over an eight-week period."
-image: "https://i0.wp.com/com89155.wordpress.com/wp-content/uploads/2024/07/b57a7b46-739e-4263-baf1-3a567b42556c.jpeg?fit=1200%2C675&ssl=1"
+takeaway: "In this eight-week survey study, learning new skills was linked with better brain connectivity and cognitive function, but the benefits seemed to depend on keeping at it over time."
+image: "/assets/images/articles/brain-connectivity-new-learnt-skills.jpeg"
+imageAlt: "Research poster titled 'The Relationship Between Brain Connectivity and New Learnt Skills', with brain scan images, a world map, and ring charts of survey results."
 tags: research
 permalink: /research/brain-connectivity-new-learnt-skills/
 ---
 *The UnknownNow is in proud collaboration with AstraStem*
+
+*This article also appears in [Intersect: The Stanford Journal of Science, Technology, and Society](https://ojs.stanford.edu/ojs/index.php/intersect/article/view/3393/1714).*
 
 ## Abstract
 
@@ -24,6 +28,8 @@ permalink: /research/brain-connectivity-new-learnt-skills/
 **Conclusions:** This study offers insightful information about the connection between brain connectivity and learning new skills across a variety of age and ethnic groups. According to the research, picking up new abilities can improve brain connectivity and cognitive functions, but long-term participation is necessary to keep these advantages. To promote cognitive growth and brain connectivity, educational interventions should centre on ongoing and interesting skill-learning activities.
 
 **Keywords:** Brain Connectivity, Youth, Neuroscience, Learning Of Skills, Cognitive Function
+
+<blockquote class="pullquote">According to the research, picking up new abilities can improve brain connectivity and cognitive functions, but long-term participation is necessary to keep these advantages.</blockquote>
 
 ## Introduction
 
@@ -45,7 +51,7 @@ Through the pre-study survey, demographic factors such as age, gender, and race 
 
 ## Results From 3 Surveys
 
-In the 3 surveys conducted in intervals of 2 weeks, 4 weeks, and 7 weeks, results varied. There was an increase in participants reporting active learning by the 4th week compared to the 2nd week, however by the 7th week, activity levels decreased — indicating a spike in engagement followed by a decline. Reports of improved focus and concentration increased consistently throughout the study, from 0%, to 3.3%, to 14%. Problem-solving improvements spiked early but decreased by the third survey. Memory-related improvements increased steadily across the study period, from 4%, to 6.7%, to 14%.
+In the 3 surveys conducted in intervals of 2 weeks, 4 weeks, and 7 weeks, results varied. There was an increase in participants reporting active learning by the 4th week compared to the 2nd week, however by the 7th week, activity levels decreased, indicating a spike in engagement followed by a decline. Reports of improved focus and concentration increased consistently throughout the study, from 0%, to 3.3%, to 14%. Problem-solving improvements spiked early but decreased by the third survey. Memory-related improvements increased steadily across the study period, from 4%, to 6.7%, to 14%.
 
 Access to full results linked [here](https://drive.google.com/file/d/15oJkxfTQtNDGlYHDj83zdG3be2g32jpn/view?usp=drivesdk).
 
@@ -63,7 +69,7 @@ Research indicates that children from communities and households with lower soci
 
 **Brain Connectivity and Cognitive Function**
 
-Brain connectivity encompasses both structural and functional aspects, which are integral to cognitive function. Structural connectivity remains relatively stable over short periods of time, but over longer periods, these structural connections can undergo modifications in response to experiences or learning processes — a phenomenon referred to as experience-dependent plasticity. A review of controlled cognitive training (CT) trials revealed increases in functional connectivity within cognitive brain networks following CT interventions, reflecting adaptive changes in brain network organisation associated with cognitive improvements.
+Brain connectivity encompasses both structural and functional aspects, which are integral to cognitive function. Structural connectivity remains relatively stable over short periods of time, but over longer periods, these structural connections can undergo modifications in response to experiences or learning processes, a phenomenon referred to as experience-dependent plasticity. A review of controlled cognitive training (CT) trials revealed increases in functional connectivity within cognitive brain networks following CT interventions, reflecting adaptive changes in brain network organisation associated with cognitive improvements.
 
 ## Discussion
 

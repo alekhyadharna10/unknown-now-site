@@ -5,7 +5,9 @@ date: 2024-05-28
 displayDate: "May 28, 2024"
 author: "Aamuktha Yalamanchili"
 summary: "An overview of how bioengineered brain tissue is created using stem cells and advanced biotechnologies, and its emerging applications in regenerative medicine, personalized treatment, and drug development."
-image: "https://i0.wp.com/com89155.wordpress.com/wp-content/uploads/2024/05/img_5358.jpeg?fit=800%2C1200&ssl=1"
+takeaway: "Brain tissue grown from a patient's own stem cells (iPSCs) may help scientists study what causes disease, find new treatment targets, and tailor therapies. These applications are still emerging."
+image: "/assets/images/articles/bioengineered-brain-tissue-therapy-research.jpeg"
+imageAlt: "Close-up of a machine lit in blue-green light, with fine strands of material coming off it."
 tags: research
 permalink: /research/bioengineered-brain-tissue-therapy-research/
 ---
@@ -19,7 +21,9 @@ The creation of bioengineered brain tissue represents the mixing of various type
 
 These stem cells can be carefully manipulated and guided to differentiate into particular neuronal lineages, simulating the diversity and organization of cells present in the brain. The creation of functioning brain-like structures that can mimic specific characteristics of neural tissue, like connection and functionality, depends on this process. These differentiated cells can be cultivated in a more physiologically appropriate environment with the incorporation of 3D culture methods, which facilitates cell-cell interactions and the creation of complex tissue structures. The precision and spatial organization of these cells are further improved by bioprinting techniques, which make it possible to create complex three-dimensional structures that closely mimic genuine brain tissue. Microfluidic devices make it possible to provide a regulated milieu for the growth and maturation of bioengineered brain tissue, enabling precise manipulation of biochemical cues, such as growth hormones and oxygen levels.
 
-The potential of bioengineered brain tissue in regenerative medicine is enormous, despite the fact that there are still obstacles to overcome — such as maximizing the integration and survival of transplanted cells, guaranteeing correct functionality and connectivity within the host brain, handling immune rejection, and ethical issues. With further study and advancement, these strategies could revolutionize the way that neurological disorders, traumatic brain injuries, and neurodegenerative diseases are treated, giving patients hope for better quality of life and functional results.
+The potential of bioengineered brain tissue in regenerative medicine is enormous, despite the fact that there are still obstacles to overcome, such as maximizing the integration and survival of transplanted cells, guaranteeing correct functionality and connectivity within the host brain, handling immune rejection, and ethical issues. With further study and advancement, these strategies could revolutionize the way that neurological disorders, traumatic brain injuries, and neurodegenerative diseases are treated, giving patients hope for better quality of life and functional results.
+
+<blockquote class="pullquote">Customized bioengineered brain tissue has great potential to transform neuroscience and progress the creation of precision medicine treatments for neurological illnesses.</blockquote>
 
 ## Bioengineered Tissue in Therapy
 
@@ -29,11 +33,22 @@ This method is especially promising for disorders like Parkinson's disease, wher
 
 When it comes to traumatic brain injuries, which frequently cause long-term neurological abnormalities, bioengineered brain tissue presents an opportunity to support tissue regeneration and functional recovery, establishing a favorable environment for axonal regeneration and synaptic reconnection by implanting synthetic tissues or seeding neural cells into scaffolds.
 
+<figure class="fig-flow" aria-label="Simplified diagram of how bioengineered brain tissue is made and used, in four steps">
+<div class="fstep fs1"><strong>1. Patient cells</strong><span>The starting point is patient-specific cells.</span></div>
+<div class="farrow" aria-hidden="true">→</div>
+<div class="fstep fs2"><strong>2. Stem cells</strong><span>The cells become induced pluripotent stem cells (iPSCs).</span></div>
+<div class="farrow" aria-hidden="true">→</div>
+<div class="fstep fs3"><strong>3. Brain tissue</strong><span>Tissue engineering methods grow the stem cells into brain tissue.</span></div>
+<div class="farrow" aria-hidden="true">→</div>
+<div class="fstep fs4"><strong>4. Uses</strong><span>Therapy, disease research, and drug development.</span></div>
+<figcaption>From patient cells to bioengineered brain tissue, in simplified form.</figcaption>
+</figure>
+
 ## Personalized Medicine and Drug Development
 
 One important step toward more efficient and customized therapies for neurological disorders is the use of bioengineered brain tissue for personalized medicine. Through the utilization of induced pluripotent stem cells (iPSCs) sourced from particular patients, scientists are able to produce patient-specific brain tissue models that faithfully replicate the distinct genetic and biological attributes of the subject. These customized brain tissue models provide insights into the fundamental causes of neurological illnesses and individual differences in disease progression, making them invaluable resources for researching disease mechanisms at the cellular and molecular levels. These models also offer a platform for testing prospective treatment interventions with unparalleled relevance and precision, as they closely resemble the biology of the patient.
 
-Drug development and testing is one of the most exciting uses of customized bioengineered brain tissue. Conventional drug development methodologies frequently depend on animal models or generic cell lines, which may not adequately represent the intricacy of human biology or precisely forecast medication reactions in specific patients. Researchers can identify compounds with improved efficacy and safety profiles by conducting high-throughput screening of therapeutic candidates in a more physiologically appropriate context using individualized brain tissue models. These models also allow scientists to study the dynamics and pharmacokinetics of medications inside the brain microenvironment, offering vital information about drug distribution and penetration — crucial for forecasting possible side effects, refining medication dosage schedules, and ultimately increasing clinical trial success rates.
+Drug development and testing is one of the most exciting uses of customized bioengineered brain tissue. Conventional drug development methodologies frequently depend on animal models or generic cell lines, which may not adequately represent the intricacy of human biology or precisely forecast medication reactions in specific patients. Researchers can identify compounds with improved efficacy and safety profiles by conducting high-throughput screening of therapeutic candidates in a more physiologically appropriate context using individualized brain tissue models. These models also allow scientists to study the dynamics and pharmacokinetics of medications inside the brain microenvironment, offering vital information about drug distribution and penetration, crucial for forecasting possible side effects, refining medication dosage schedules, and ultimately increasing clinical trial success rates.
 
 ## Conclusion
 

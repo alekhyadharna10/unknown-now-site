@@ -1,0 +1,68 @@
+---
+layout: base.njk
+permalink: /projects/
+title: "Projects"
+description: "Current, ongoing, and earlier research projects at The UnknownNow."
+heroEyebrow: "Projects"
+heroTitle: "What we are working on"
+heroLede: "Studies and tools our team is building, running, and learning from."
+leadership: "Research leadership: Akshaya S. Ganji, Lead. Aamuktha Yalamanchili, Support."
+groups:
+  - name: "Current"
+    items:
+      - title: "Sensory Accessibility Audit"
+        body: "An 18-item observation tool for scoring how preschool classrooms work for different sensory needs, plus a version for shared public spaces. Neurodivergent reviewers shape it, and we are piloting it in preschool classrooms."
+      - title: "Women’s Health Study"
+        body: "An All of Us study of PMOS (formerly PCOS) and endometriosis. We compare self-reported diagnoses with diagnoses in health records and look at whether the gaps follow access to care."
+  - name: "Ongoing"
+    items:
+      - title: "Sensory Sensitivity Study"
+        body: "How people with ASD, PTSD, or high sensory sensitivity respond to controlled sounds and visuals, compared with matched controls."
+      - title: "Nostalgia Study"
+        body: "Whether recalling a fond memory helps or hurts people with high trait worry during real academic stress."
+  - name: "Earlier Work"
+    items:
+      - title: "Social isolation and the brain"
+        body: "How social isolation changes brain development and relationships."
+      - title: "Adolescent coping and academic stress"
+        body: "How adolescents’ coping habits under academic stress relate to emotional brain function, with 63 high school students."
+        link: "/published-work/"
+        linkText: "See the preprint"
+      - title: "AstraStem collaboration"
+        body: "Brain connectivity and learning new skills across age groups."
+        link: "/research/brain-connectivity-new-learnt-skills/"
+        linkText: "Read the article"
+---
+<section class="hero">
+  <div class="container">
+    <p class="eyebrow">{{ heroEyebrow }}</p>
+    <h1>{{ heroTitle }}</h1>
+    <p class="lede">{{ heroLede }}</p>
+  </div>
+</section>
+{% for g in groups %}
+<section>
+  <div class="container">
+    <div class="section-head">
+      <h2>{{ g.name }}</h2>
+    </div>
+    <div class="card-grid">
+      {% for p in g.items %}
+      <div class="card">
+        <h3>{{ p.title }}</h3>
+        <p>{{ p.body }}</p>
+        {% if "Women" in p.title %}{% include "fig-venn.njk" %}{% endif %}
+        {% if "Sensory Sensitivity" in p.title %}{% include "fig-sensory.njk" %}{% endif %}
+        {% if "Nostalgia" in p.title %}{% include "fig-nostalgia.njk" %}{% endif %}
+        {% if p.link %}<p><a class="proj-link" href="{{ p.link }}">{{ p.linkText }} →</a></p>{% endif %}
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endfor %}
+<section>
+  <div class="container">
+    <p class="proj-lead">{{ leadership }}</p>
+  </div>
+</section>

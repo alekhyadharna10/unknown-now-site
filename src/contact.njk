@@ -5,7 +5,7 @@ title: "Contact"
 description: "Get in touch with The UnknownNow."
 heroEyebrow: "Contact"
 heroTitle: "Let's talk"
-heroLede: "Questions, ideas, or interested in joining the cohort? Send us a message and we'll get back to you."
+heroLede: "Have a question, an idea, or an interest in joining the cohort? Write to us."
 ---
 <section class="hero">
   <div class="container">
@@ -19,6 +19,7 @@ heroLede: "Questions, ideas, or interested in joining the cohort? Send us a mess
   <div class="container">
     <div class="contact-grid">
       <div class="contact-info">
+        {% include "fig-contact.njk" %}
         <div class="contact-card c1">
           <h3>Email</h3>
           <p><a href="mailto:{{ contact.email }}">{{ contact.email }}</a></p>
@@ -26,7 +27,7 @@ heroLede: "Questions, ideas, or interested in joining the cohort? Send us a mess
         {% for s in contact.social %}
         <div class="contact-card c2">
           <h3>{{ s.name }}</h3>
-          <p><a href="{{ s.link }}" target="_blank" rel="noopener">Follow us on {{ s.name }}</a></p>
+          <p><a href="{{ s.link }}" target="_blank" rel="noopener">{% if s.name == "Instagram" %}@the.unknownnow{% else %}Follow us on {{ s.name }}{% endif %}</a></p>
         </div>
         {% endfor %}
         <div class="contact-card c3">
@@ -37,11 +38,11 @@ heroLede: "Questions, ideas, or interested in joining the cohort? Send us a mess
 
       <form class="contact-form" name="contact" method="POST" action="/contact/thanks/" data-netlify="true" netlify-honeypot="bot-field">
         <input type="hidden" name="form-name" value="contact">
-        <p class="hp"><label>Leave this empty: <input name="bot-field"></label></p>
+        <p class="hp" aria-hidden="true"><label>Leave this empty: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
         <h2>Send us a message</h2>
-        <label for="cf-name">Your name</label>
+        <label for="cf-name">Your name <span class="req">(required)</span></label>
         <input id="cf-name" name="name" type="text" required autocomplete="name">
-        <label for="cf-email">Your email</label>
+        <label for="cf-email">Your email <span class="req">(required)</span></label>
         <input id="cf-email" name="email" type="email" required autocomplete="email">
         <label for="cf-topic">What is this about?</label>
         <select id="cf-topic" name="topic">
@@ -49,12 +50,16 @@ heroLede: "Questions, ideas, or interested in joining the cohort? Send us a mess
           <option>Joining the cohort</option>
           <option>Writing for the journal</option>
           <option>Collaborating with us</option>
-          <option>The Sensory Audit Initiative</option>
+          <option>Sensory Accessibility Audit</option>
         </select>
-        <label for="cf-message">Your message</label>
+        <label for="cf-message">Your message <span class="req">(required)</span></label>
         <textarea id="cf-message" name="message" rows="6" required></textarea>
         <button class="btn btn-primary" type="submit">Send message</button>
       </form>
     </div>
   </div>
 </section>
+
+<script>
+(function(){try{var t=new URLSearchParams(location.search).get('topic');var sel=document.getElementById('cf-topic');if(t&&sel){for(var i=0;i<sel.options.length;i++){if(sel.options[i].text===t){sel.selectedIndex=i;break;}}}}catch(e){}})();
+</script>

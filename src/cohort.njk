@@ -4,7 +4,7 @@ permalink: /cohort/
 title: "Cohort 2026"
 description: "Meet the interns and mentors of The UnknownNow."
 ---
-{% set internList = (collections.interns | sort(false, false, "data.order")) if collections.interns else [] %}
+{% set internList = (collections.interns | sort(false, false, "data.name")) if collections.interns else [] %}
 {% set mentorList = (collections.mentors | sort(false, false, "data.order")) if collections.mentors else [] %}
 <section class="hero">
   <div class="container">
@@ -41,7 +41,7 @@ description: "Meet the interns and mentors of The UnknownNow."
 {% if not internList.length %}
 <section>
   <div class="container">
-    <p class="cohort-soon">{{ cohort.emptyNote or "Our interns will be introduced here." }}</p>
+    <p class="cohort-soon">{{ cohort.emptyNote or "The 2026 cohort is settling in. Their introductions are coming soon." }}</p>
   </div>
 </section>
 {% endif %}
@@ -56,10 +56,12 @@ description: "Meet the interns and mentors of The UnknownNow."
     </div>
     <div class="people-grid">
       {% for item in internList %}
-      <div class="person">
+      <div class="person"{% if item.data.bio %} data-flip{% endif %}>
         {% if item.data.photo %}<img class="person-photo" src="{{ item.data.photo }}" alt="{{ item.data.name }}">{% else %}<span class="person-photo person-initial" aria-hidden="true">{{ item.data.name | replace("[", "") | first }}</span>{% endif %}
         <h3>{{ item.data.name }}</h3>
         <p>{{ item.data.role }}</p>
+        {% if item.data.bio %}<button class="person-more" type="button" aria-expanded="false">Read bio</button>
+        <p class="person-bio">{{ item.data.bio }}</p>{% endif %}
       </div>
       {% endfor %}
     </div>
@@ -80,7 +82,7 @@ description: "Meet the interns and mentors of The UnknownNow."
       <div class="mentor">
         {% if item.data.photo %}<img class="mentor-photo" src="{{ item.data.photo }}" alt="{{ item.data.name }}">{% else %}<span class="mentor-photo person-initial" aria-hidden="true">{{ item.data.name | replace("[", "") | first }}</span>{% endif %}
         <h3>{{ item.data.name }}</h3>
-        <span class="tag tag-live">{{ item.data.role }}</span>
+        {% if item.data.title %}<p class="mtitle">{{ item.data.title }}</p>{% else %}<span class="tag tag-live">{{ item.data.role }}</span>{% endif %}
         <p>{{ item.data.bio }}</p>
       </div>
       {% endfor %}
@@ -88,3 +90,9 @@ description: "Meet the interns and mentors of The UnknownNow."
   </div>
 </section>
 {% endif %}
+
+<script>
+(function(){var g=document.querySelector(".people-grid");if(!g)return;g.classList.add("flip-on");
+g.addEventListener("click",function(e){var p=e.target.closest(".person[data-flip]");if(!p)return;
+var o=p.classList.toggle("open");var b=p.querySelector(".person-more");if(b){b.setAttribute("aria-expanded",o);b.textContent=o?"Close":"Read bio";}});})();
+</script>
