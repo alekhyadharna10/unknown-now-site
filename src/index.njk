@@ -5,7 +5,7 @@ title: "Science Communication, Grounded in Neuroscience"
 description: "The UnknownNow is a student-run organization making credible neuroscience and psychology research understandable to a wider audience."
 heroEyebrow: "The UnknownNow"
 heroTitle: "Making real science make sense."
-heroLede: "We're a student-run organization that translates credible neuroscience and psychology research into writing people actually want to read — without dumbing it down."
+heroLede: "We're a student-run organization that translates credible neuroscience and psychology research into writing people actually want to read, and we never dumb it down to get there."
 quote: "Science communication is the organizing idea. Neuroscience is the lens we bring to it."
 pillars:
   - title: "Research & the Unknown Brain series"
@@ -16,10 +16,10 @@ pillars:
     body: "Each incoming cohort of interns is mentored directly by our founders. Interns aren't just learners. Once onboarded, they help run the organization."
     link: "/get-involved/"
     linkText: "See how to apply"
-  - title: "What we're building next"
-    body: "The Sensory Audit Initiative: a public audit of the sensory environments we move through every day. It's still an early concept, not yet live and not partnered with anyone. If you'd like to help shape it, get in touch."
-    link: "/contact/"
-    linkText: "Get in touch"
+  - title: "Now being tested"
+    body: "The Sensory Accessibility Audit is an 18-item observation tool for scoring how preschool classrooms work for different sensory needs, with a version for shared public spaces. Neurodivergent reviewers shape it, and we are piloting it in preschool classrooms."
+    link: "/projects/"
+    linkText: "See the project"
 cohortTitle: "Meet the interns running it"
 cohortBody: "Each cohort is mentored directly by our founders and takes on real responsibility in running The UnknownNow."
 cohortRoles:
@@ -66,7 +66,7 @@ cohortRoles:
       <div class="layers-text">
         {% for p in pillars %}
         <div class="lrow" data-k="{{ loop.index0 }}" tabindex="0">
-          <h3>{{ p.title }}</h3>
+          <h3>{% if loop.index0 == 0 %}{% include "ic-book.njk" %}{% elif loop.index0 == 1 %}{% include "ic-people.njk" %}{% else %}{% include "ic-check.njk" %}{% endif %}{{ p.title }}</h3>
           <p>{{ p.body }}</p>
           <a href="{{ p.link }}">{{ p.linkText }} →</a>
         </div>
@@ -90,7 +90,7 @@ cohortRoles:
     <!-- BELIEF START --><div class="belief">
       <p class="bk">Our belief</p>
       <p class="bq">{{ quote }}</p>
-      <a class="bl" href="/about/">Learn more about our mission and how we work →</a>
+      <a class="bl" href="/about/">Read our story →</a>
     </div><!-- BELIEF END -->
   </div>
 </section>
@@ -114,11 +114,11 @@ cohortRoles:
           <h3><a href="{{ item.url }}">{{ item.data.title }}</a></h3>
           <p class="lab">Authors</p><p class="val">{{ item.data.author }}</p>
           <p class="lab">Published</p><p class="val">{{ item.data.displayDate }}</p>
-          <a class="go" href="/research/">Find out more →</a>
+          <a class="go" href="{{ item.url }}">Read this piece →</a>
         </div>
       </div>
       {% endif %}{% endfor %}
-      <p class="rp-all rv"><a href="/research/">See all research →</a></p>
+      <p class="rp-all rv"><a href="/research/">See every piece →</a></p>
     </div>
   </div>
 </section>
@@ -130,7 +130,7 @@ cohortRoles:
   <div class="container">
     <p class="kicker rv">Our belief</p>
     <blockquote class="split-words">{{ quote }}</blockquote>
-    <p class="rv"><a href="/about/">Learn more about our mission and how we work →</a></p>
+    <p class="rv"><a href="/about/">Read our story →</a></p>
   </div>
 </section>
 
@@ -140,12 +140,13 @@ cohortRoles:
       <p class="kicker rv">The cohort</p>
       <h2 class="split-words">{{ cohortTitle }}</h2>
       <p class="rv">{{ cohortBody }}</p>
+      {% include "fig-cohort.njk" %}
       <p><a class="btn btn-primary pop" href="/get-involved/">Apply to the next cohort</a></p>
     </div>
     <div class="role-stack">
       {% for r in cohortRoles %}
       <div class="role r{{ loop.index }}">
-        <button class="role-head" type="button" aria-expanded="false" aria-controls="role-{{ loop.index }}"><span>{{ r.name }}</span><i class="role-plus" aria-hidden="true"></i></button>
+        <button class="role-head" type="button" aria-expanded="false" aria-controls="role-{{ loop.index }}"><span>{% if r.name == "Writers" %}{% include "ic-pencil.njk" %}{% elif r.name == "Editors" %}{% include "ic-check.njk" %}{% elif r.name == "Designers" %}{% include "ic-layout.njk" %}{% elif r.name == "Outreach" %}{% include "ic-megaphone.njk" %}{% endif %}{{ r.name }}</span><i class="role-plus" aria-hidden="true"></i></button>
         <div class="role-body" id="role-{{ loop.index }}" role="region"><div class="role-inner"><p>{{ r.body }}</p></div></div>
       </div>
       {% endfor %}

@@ -3,13 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Contact — The UnknownNow</title>
+<title>Contact | The UnknownNow</title>
 <meta name="description" content="Get in touch with The UnknownNow.">
+
+<!-- OGMETA START -->
+<meta property="og:site_name" content="The UnknownNow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contact | The UnknownNow">
+<meta property="og:description" content="Get in touch with The UnknownNow.">
+<meta property="og:url" content="https://the-unknown-now.netlify.app/contact/">
+<meta property="og:image" content="https://the-unknown-now.netlify.app/assets/images/logo.jpeg">
+<meta name="twitter:card" content="summary">
+<!-- OGMETA END -->
 <link rel="stylesheet" href="/style.css">
 <script>document.documentElement.className += ' js';</script>
 <!-- HFONT START --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Newsreader:wght@500;600;700&display=swap" rel="stylesheet"><!-- HFONT END -->
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 
 <header class="site-header">
   <div class="container">
@@ -22,25 +33,32 @@
     <nav class="site-nav" aria-label="Primary">
       <a href="/about/" >About</a>
       <a href="/research/" >Research</a>
+      
       <div class="nav-drop">
+        <a class="drop-toggle" href="/projects/" aria-haspopup="true">Projects</a>
+        <div class="drop-menu">
+          <a href="/projects/">Projects</a>
+          <a href="/published-work/">Published Work</a>
+        </div>
+      </div>
+      <a href="/contact/" aria-current="page">Contact</a>
+      <div class="nav-drop nav-cta-wrap">
         <a class="drop-toggle" href="/get-involved/" aria-haspopup="true">Get Involved</a>
         <div class="drop-menu">
           <a href="/get-involved/">Get Involved</a>
           <a href="/cohort/">Cohort 2026</a>
         </div>
       </div>
-      <a href="/published-work/" >Published Work</a>
-      <a href="/contact/" aria-current="page">Contact</a>
     </nav>
   </div>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
   <section class="hero">
   <div class="container">
     <p class="eyebrow">Contact</p>
     <h1>Let&#39;s talk</h1>
-    <p class="lede">Questions, ideas, or interested in joining the cohort? Send us a message and we&#39;ll get back to you.</p>
+    <p class="lede">Have a question, an idea, or an interest in joining the cohort? Write to us.</p>
   </div>
 </section>
 
@@ -48,6 +66,12 @@
   <div class="container">
     <div class="contact-grid">
       <div class="contact-info">
+        <figure class="fig-contact"><svg viewBox="0 0 240 150" role="img" aria-label="Illustration of an envelope and a speech bubble" stroke="#2B3548" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+<rect x="20" y="50" width="130" height="86" rx="10" fill="#DDE3F0"/><path d="M20 60l65 46 65-46" fill="none"/>
+<path d="M110 18h100a10 10 0 0 1 10 10v44a10 10 0 0 1-10 10h-52l-18 16v-16h-30a10 10 0 0 1-10-10V28a10 10 0 0 1 10-10z" fill="#E4EBE2"/>
+<circle cx="130" cy="50" r="4" fill="#2B3548"/><circle cx="160" cy="50" r="4" fill="#2B3548"/><circle cx="190" cy="50" r="4" fill="#2B3548"/></svg>
+</figure>
+
         <div class="contact-card c1">
           <h3>Email</h3>
           <p><a href="mailto:theunknownnowinitiative@gmail.com">theunknownnowinitiative@gmail.com</a></p>
@@ -55,7 +79,7 @@
         
         <div class="contact-card c2">
           <h3>Instagram</h3>
-          <p><a href="https://www.instagram.com/the.unknownnow/" target="_blank" rel="noopener">Follow us on Instagram</a></p>
+          <p><a href="https://www.instagram.com/the.unknownnow/" target="_blank" rel="noopener">@the.unknownnow</a></p>
         </div>
         
         <div class="contact-card c3">
@@ -66,11 +90,11 @@
 
       <form class="contact-form" name="contact" method="POST" action="/contact/thanks/" data-netlify="true" netlify-honeypot="bot-field">
         <input type="hidden" name="form-name" value="contact">
-        <p class="hp"><label>Leave this empty: <input name="bot-field"></label></p>
+        <p class="hp" aria-hidden="true"><label>Leave this empty: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
         <h2>Send us a message</h2>
-        <label for="cf-name">Your name</label>
+        <label for="cf-name">Your name <span class="req">(required)</span></label>
         <input id="cf-name" name="name" type="text" required autocomplete="name">
-        <label for="cf-email">Your email</label>
+        <label for="cf-email">Your email <span class="req">(required)</span></label>
         <input id="cf-email" name="email" type="email" required autocomplete="email">
         <label for="cf-topic">What is this about?</label>
         <select id="cf-topic" name="topic">
@@ -78,15 +102,19 @@
           <option>Joining the cohort</option>
           <option>Writing for the journal</option>
           <option>Collaborating with us</option>
-          <option>The Sensory Audit Initiative</option>
+          <option>Sensory Accessibility Audit</option>
         </select>
-        <label for="cf-message">Your message</label>
+        <label for="cf-message">Your message <span class="req">(required)</span></label>
         <textarea id="cf-message" name="message" rows="6" required></textarea>
         <button class="btn btn-primary" type="submit">Send message</button>
       </form>
     </div>
   </div>
 </section>
+
+<script>
+(function(){try{var t=new URLSearchParams(location.search).get('topic');var sel=document.getElementById('cf-topic');if(t&&sel){for(var i=0;i<sel.options.length;i++){if(sel.options[i].text===t){sel.selectedIndex=i;break;}}}}catch(e){}})();
+</script>
 
 </main>
 
@@ -147,7 +175,7 @@
   function frame(now){
     requestAnimationFrame(frame);
     var p=Math.min(1,Math.max(0,(window.scrollY||0)/maxScroll()));
-    pd+=(p-pd)*0.2;
+    pd+=(p-pd)*((window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)?1:0.2); /*RMOK*/
     var headY=-8+pd*(H+16), i, o;
     ctx.clearRect(0,0,W,H);
     ctx.lineWidth=1; ctx.strokeStyle='rgba('+LINE+',0.26)'; net();
@@ -155,7 +183,7 @@
     ctx.lineWidth=1.2; ctx.strokeStyle='rgba('+ORANGE+',0.8)'; net(); ctx.restore();
     for(i=0;i<pts.length;i++){
       o=pts[i]; var passed=o.y<=headY;
-      if(passed&&!o.was){ o.was=true; if(init&&o.sec) o.age=now; }
+      if(passed&&!o.was){ o.was=true; if(init&&o.sec&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)) o.age=now; }
       if(!passed) o.was=false;
       var col=passed?(o.sec?GOLD:ORANGE):LINE, r=(o.sec?3.6:2)+(i===hover?1.2:0);
       if(o.age>=0){
@@ -184,7 +212,7 @@
 <!-- NAVNEURON START -->
 <script>
 (function(){
-  var want=['About','Research','Get Involved','Published Work','Contact'], done={};
+  var want=['About','Research','Get Involved','Projects','Published Work','Contact'], done={};
   document.querySelectorAll('header a, nav a').forEach(function(a){
     var t=a.textContent.replace(/\s+/g,' ').trim();
     if(want.indexOf(t)===-1||done[t]||a.classList.contains('nn')) return;

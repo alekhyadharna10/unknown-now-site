@@ -5,21 +5,34 @@ date: 2024-06-16
 displayDate: "June 16, 2024"
 author: "Akshaya Ganji"
 summary: "A review of how probiotic and prebiotic interventions targeting the gut microbiome could serve as adjunctive therapies for regulating neurodegenerative diseases via the gut-brain axis."
-image: "https://com89155.wordpress.com/wp-content/uploads/2024/06/9c082538-6a11-415a-8e9f-f42307e061c0.jpeg"
+takeaway: "Gut bacteria appear to influence thinking, mood, and vulnerability to some brain diseases. Probiotics and prebiotics may help as add-on therapies, but this review describes early promising effects, not proven cures."
+image: "/assets/images/articles/probiotic-prebiotic-gut-microbiome-neurodegenerative-diseases.jpeg"
+imageAlt: "Diagram of gut-brain communication: arrows run from the gut up to the brain through the circulatory system and the vagus nerve, carrying metabolites, vitamins, neurotransmitters, hormones, cytokines and other signals."
 tags: research
 permalink: /research/probiotic-prebiotic-gut-microbiome-neurodegenerative-diseases/
 ---
-*Akshaya Ganji, Adlai E. Stevenson High School ([The UnknownNow](https://www.instagram.com/the.unknownnow/))*
+*Akshaya Ganji, Co-Founder, The UnknownNow*
 
 ## Introduction
 
 Past research has indicated that gut bacteria has the ability to influence cognitive and emotional abilities. On the other hand, such bacteria have also been shown to influence vulnerability to certain brain diseases. For instance, Chlamydia pneumoniae, Helicobacter pylori, and Cutibacterium acnes have been found to inhabit the brains of patients with neurodegenerative disease. Moreover, patients with Parkinson's disease have a substance called synuclein, which is created by gut bacteria and has the ability to travel via nerves to the brain.
 
-This is possible because nerves are connected to your brain and gut — as substances curated by bacteria in the gut enter your blood, they could send signals to your brain by stimulating immune system cells. Recognizing the roles of bacteria will allow us to change the microbes to improve our health. Moreover, pro- and prebiotics have been found to improve the function of the central nervous system (CNS) and play a significant role in the prevention and treatment of brain disorders because of their ability to modulate the gut-brain axis. This paper will specifically focus on possible ways pro- and prebiotics can be used as adjacent therapies to regulate certain neurodegenerative diseases.
+This is possible because nerves are connected to your brain and gut, as substances curated by bacteria in the gut enter your blood, they could send signals to your brain by stimulating immune system cells. Recognizing the roles of bacteria will allow us to change the microbes to improve our health. Moreover, pro- and prebiotics have been found to improve the function of the central nervous system (CNS) and play a significant role in the prevention and treatment of brain disorders because of their ability to modulate the gut-brain axis. This paper will specifically focus on possible ways pro- and prebiotics can be used as adjacent therapies to regulate certain neurodegenerative diseases.
+
+<blockquote class="pullquote">Past research has indicated that gut bacteria has the ability to influence cognitive and emotional abilities.</blockquote>
 
 ## Gut Microbiota and Brain Communication
 
 The gut microbiota communicate with each other through neural, immune, and endocrine signals. Indirect communication pathways could be microbial metabolites (e.g. short-chain fatty acids, exopolysaccharides, lipopolysaccharides) crossing the intestinal epithelium. Microbial metabolites can activate G-protein coupled receptors (GPCRs) in the enteric nervous system (ENS) and central nervous system, regulating metabolism and inflammation. Toll-like receptors (TLRs) are activated by microbial components, triggering immune and neurohormonal responses. These receptors can regulate T cell homeostasis and may protect against neuroinflammatory disorders.
+
+<figure class="fig-flow" aria-label="Simplified gut to brain diagram in three steps">
+<div class="fstep fs1"><strong>1. The gut</strong><span>Bacteria in the gut make substances that can affect the body.</span></div>
+<div class="farrow" aria-hidden="true">→</div>
+<div class="fstep fs2"><strong>2. The messengers</strong><span>Those substances can enter the blood, travel along nerves, or stimulate immune cells.</span></div>
+<div class="farrow" aria-hidden="true">→</div>
+<div class="fstep fs3"><strong>3. The brain</strong><span>The signals may shape thinking, mood, and vulnerability to brain disease.</span></div>
+<figcaption>A simplified gut-brain axis, as described in this review.</figcaption>
+</figure>
 
 ## Impacts of Pro- and Prebiotics on the CNS
 

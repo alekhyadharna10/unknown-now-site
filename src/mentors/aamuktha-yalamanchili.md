@@ -1,7 +1,8 @@
 ---
 name: "Aamuktha Yalamanchili"
 role: "Co-founder"
-bio: "[Bio to be written by Aamuktha.]"
+title: "Co-Founder, Lead of the 2026 Internship Cohort"
+bio: "Bio coming soon."
 photo: "/assets/images/aamuktha-yalamanchili.png"
 order: 1
 ---

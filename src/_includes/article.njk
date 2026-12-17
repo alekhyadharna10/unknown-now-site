@@ -6,10 +6,11 @@ layout: base.njk
     <p><a href="/research/">← Back to Research</a></p>
     <span class="article-meta">Unknown Brain series · {{ displayDate }} · {{ author }}</span>
     <h1>{{ title }}</h1>
-    {% if image %}<img class="article-image" src="{{ image }}" alt="{{ title }}">{% endif %}
+    {% if image %}<img class="article-image" src="{{ image }}" alt="{{ imageAlt or title }}">{% endif %}
   </header>
 
   <div class="article-body">
+    {% if takeaway %}<aside class="takeaway" aria-label="Key takeaway"><p class="takeaway-label">Key takeaway</p><p>{{ takeaway }}</p></aside>{% endif %}
     {{ content | safe }}
   </div>
 </div>

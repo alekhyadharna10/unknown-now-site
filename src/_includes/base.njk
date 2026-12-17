@@ -3,13 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ title }} — The UnknownNow</title>
-<meta name="description" content="{{ description }}">
+<title>{{ title }} | The UnknownNow</title>
+<meta name="description" content="{{ description or summary or 'Student-run neuroscience communication from The UnknownNow.' }}">
+
+<!-- OGMETA START -->
+<meta property="og:site_name" content="The UnknownNow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ title }} | The UnknownNow">
+<meta property="og:description" content="{{ description or summary or 'Student-run neuroscience communication from The UnknownNow.' }}">
+<meta property="og:url" content="https://the-unknown-now.netlify.app{{ page.url }}">
+<meta property="og:image" content="https://the-unknown-now.netlify.app{{ image or '/assets/images/logo.jpeg' }}">
+<meta name="twitter:card" content="summary">
+<!-- OGMETA END -->
 <link rel="stylesheet" href="/style.css">
 <script>document.documentElement.className += ' js';</script>
 <!-- HFONT START --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Newsreader:wght@500;600;700&display=swap" rel="stylesheet"><!-- HFONT END -->
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 
 <header class="site-header">
   <div class="container">
@@ -22,20 +33,27 @@
     <nav class="site-nav" aria-label="Primary">
       <a href="/about/" {% if page.url == "/about/" %}aria-current="page"{% endif %}>About</a>
       <a href="/research/" {% if page.url == "/research/" %}aria-current="page"{% endif %}>Research</a>
+      
       <div class="nav-drop">
+        <a class="drop-toggle" href="/projects/" aria-haspopup="true"{% if page.url == "/projects/" or page.url == "/published-work/" %} aria-current="page"{% endif %}>Projects</a>
+        <div class="drop-menu">
+          <a href="/projects/">Projects</a>
+          <a href="/published-work/">Published Work</a>
+        </div>
+      </div>
+      <a href="/contact/" {% if page.url == "/contact/" %}aria-current="page"{% endif %}>Contact</a>
+      <div class="nav-drop nav-cta-wrap">
         <a class="drop-toggle" href="/get-involved/" aria-haspopup="true"{% if page.url == "/get-involved/" or page.url == "/cohort/" %} aria-current="page"{% endif %}>Get Involved</a>
         <div class="drop-menu">
           <a href="/get-involved/">Get Involved</a>
           <a href="/cohort/">Cohort 2026</a>
         </div>
       </div>
-      <a href="/published-work/" {% if page.url == "/published-work/" %}aria-current="page"{% endif %}>Published Work</a>
-      <a href="/contact/" {% if page.url == "/contact/" %}aria-current="page"{% endif %}>Contact</a>
     </nav>
   </div>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
   {{ content | safe }}
 </main>
 
@@ -96,7 +114,7 @@
   function frame(now){
     requestAnimationFrame(frame);
     var p=Math.min(1,Math.max(0,(window.scrollY||0)/maxScroll()));
-    pd+=(p-pd)*0.2;
+    pd+=(p-pd)*((window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)?1:0.2); /*RMOK*/
     var headY=-8+pd*(H+16), i, o;
     ctx.clearRect(0,0,W,H);
     ctx.lineWidth=1; ctx.strokeStyle='rgba('+LINE+',0.26)'; net();
@@ -104,7 +122,7 @@
     ctx.lineWidth=1.2; ctx.strokeStyle='rgba('+ORANGE+',0.8)'; net(); ctx.restore();
     for(i=0;i<pts.length;i++){
       o=pts[i]; var passed=o.y<=headY;
-      if(passed&&!o.was){ o.was=true; if(init&&o.sec) o.age=now; }
+      if(passed&&!o.was){ o.was=true; if(init&&o.sec&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)) o.age=now; }
       if(!passed) o.was=false;
       var col=passed?(o.sec?GOLD:ORANGE):LINE, r=(o.sec?3.6:2)+(i===hover?1.2:0);
       if(o.age>=0){
@@ -133,7 +151,7 @@
 <!-- NAVNEURON START -->
 <script>
 (function(){
-  var want=['About','Research','Get Involved','Published Work','Contact'], done={};
+  var want=['About','Research','Get Involved','Projects','Published Work','Contact'], done={};
   document.querySelectorAll('header a, nav a').forEach(function(a){
     var t=a.textContent.replace(/\s+/g,' ').trim();
     if(want.indexOf(t)===-1||done[t]||a.classList.contains('nn')) return;

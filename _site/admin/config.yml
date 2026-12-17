@@ -161,6 +161,8 @@ collections:
               - { label: "Description", name: "body", widget: "text" }
               - { label: "Link URL", name: "link", widget: "string", required: false }
               - { label: "Link Text", name: "linkText", widget: "string", required: false }
+              - { label: "Page On Our Site", name: "siteLink", widget: "string", required: false }
+              - { label: "Our Site Link Text", name: "siteLinkText", widget: "string", required: false }
 
       - name: "contact"
         label: "Contact Info"
@@ -188,6 +190,8 @@ collections:
       - { label: "Author", name: "author", widget: "string" }
       - { label: "Summary", name: "summary", widget: "text" }
       - { label: "Featured Image", name: "image", widget: "image", required: false }
+      - { label: "Image Description (alt text)", name: "imageAlt", widget: "string", required: false, hint: "Describe the picture for screen readers." }
+      - { label: "Key Takeaway", name: "takeaway", widget: "text", required: false, hint: "One or two sentences shown in the green box at the top." }
       - { label: "Body", name: "body", widget: "markdown" }
       - { label: "Layout", name: "layout", widget: "hidden", default: "article.njk" }
       - { label: "Tags", name: "tags", widget: "hidden", default: "research" }
@@ -207,6 +211,7 @@ collections:
     fields:
       - { label: "Name", name: "name", widget: "string" }
       - { label: "Role", name: "role", widget: "string", required: false }
+      - { label: "Bio", name: "bio", widget: "text", required: false }
       - { label: "Photo", name: "photo", widget: "image", required: false, hint: "Only add a photo if they have agreed to it." }
       - { label: "Display Order (1 = first)", name: "order", widget: "number", value_type: "int", required: false, default: 100 }
 

@@ -5,7 +5,7 @@ title: "Published Work"
 description: "Where The UnknownNow's work has appeared and been archived."
 heroEyebrow: "Published Work"
 heroTitle: "Where our work has appeared."
-heroLede: "These are real publication credits — our writing has appeared in or been archived by the outlets below. We're specific about what each relationship actually is."
+heroLede: "These are real publication credits. Our writing has appeared in or been archived by the outlets below. We're specific about what each relationship actually is."
 ---
 <section class="hero">
   <div class="container">
@@ -20,9 +20,11 @@ heroLede: "These are real publication credits — our writing has appeared in or
     <div class="card-grid">
       {% for item in publishedWork.items %}
       <div class="card">
-        <span class="tag tag-{{ item.tag }}">{{ item.tagLabel }}</span>
+        {% if item.logo %}<img class="pw-logo" src="{{ item.logo }}" alt="{{ item.logoAlt }}">{% endif %}
+        <span class="tag tag-{{ item.tag }}">{{ item.tagLabel }}</span>{% if item.year %} <span class="pw-year">{{ item.year }}</span>{% endif %}
         <h3>{{ item.name }}</h3>
         <p>{{ item.body }} <a href="{{ item.link }}">{{ item.linkText }} →</a></p>
+        {% if item.siteLink %}<p class="pw-site"><a href="{{ item.siteLink }}">{{ item.siteLinkText }} →</a></p>{% endif %}
       </div>
       {% endfor %}
     </div>

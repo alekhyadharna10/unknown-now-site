@@ -8,20 +8,22 @@ heroTitle: "Why we exist"
 heroLede: "The UnknownNow started with a simple frustration: good neuroscience research rarely reaches the people it's actually about. We built an organization to close that gap."
 missionKicker: "Our mission"
 missionHeading: "Science communication first, neuroscience as our lens"
-missionBody: "We are aspiring medical professionals who attempt to understand OUR unknowns in the rapidly growing field of neuroscience. We strive to educate and advocate for the general public on prominent medical issues present in our world today, and to contribute to the advancement of the medical field. We believe credible science shouldn't require a research background to understand, so we translate neuroscience and psychology research into writing that's accurate, specific, and genuinely readable."
+missionBody: "We are aspiring medical professionals who attempt to understand <em>our</em> unknowns in the rapidly growing field of neuroscience. We strive to educate and advocate for the general public on prominent medical issues present in our world today, and to contribute to the advancement of the medical field. We believe credible science shouldn't require a research background to understand, so we translate neuroscience and psychology research into writing that's accurate, specific, and genuinely readable."
 missionBody2: "We take a foundation-first approach: we'd rather do a small number of things well and honestly than overstate what we've built. If something's still in progress, we say so."
 storyKicker: "Our story"
 storyHeading: "Why we do this"
-storyBody: "Through personal challenges with neurological issues, and a lack of resources alongside an unsupportive community, we want to bring change to these challenges. Whether it's through scientific research or community involvement, we aim to find our unknowns."
+storyBody: "Our own experiences with neurological issues, and with how little support and community surrounded them, drive this work, through research and through the communities we are part of."
 foundersKicker: "Founders"
 foundersHeading: "Who runs this"
 founders:
   - name: "Aamuktha Yalamanchili"
+    title: "Co-Founder, Lead of the 2026 Internship Cohort"
     photo: "/assets/images/aamuktha-yalamanchili.png"
-    bio: "[One or two sentences on their background and role — replace with real bio.]"
+    bio: "Bio coming soon."
   - name: "Akshaya S. Ganji"
+    title: "Co-Founder, Research Lead"
     photo: "/assets/images/akshaya-ganji.jpeg"
-    bio: "[One or two sentences on their background and role — replace with real bio.]"
+    bio: "Akshaya S. Ganji is a sophomore in the Honors College at Florida International University, studying Biological Sciences on a pre-med track with minors in Philosophy and Women’s Studies. Her research moves between health equity, neuroscience, women’s health, and health policy. She co-founded The UnknownNow to get credible neuroscience and psychology research to the people it affects, and she leads its research."
 ---
 <section class="hero">
   <div class="container">
@@ -37,7 +39,7 @@ founders:
       <p class="kicker">{{ missionKicker }}</p>
       <h2>{{ missionHeading }}</h2>
     </div>
-    <p>{{ missionBody }}</p>
+    <p>{{ missionBody | safe }}</p>
     <p>{{ missionBody2 }}</p>
   </div>
 </section>
@@ -55,6 +57,16 @@ founders:
 <section>
   <div class="container">
     <div class="section-head">
+      <p class="kicker">Our timeline</p>
+      <h2>How we got here</h2>
+    </div>
+    {% include "fig-timeline.njk" %}
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head">
       <p class="kicker">{{ foundersKicker }}</p>
       <h2>{{ foundersHeading }}</h2>
     </div>
@@ -63,6 +75,7 @@ founders:
       <div class="card">
         {% if f.photo %}<img class="fphoto founder-photo" src="{{ f.photo }}" alt="{{ f.name }}">{% endif %}
         <h3>{{ f.name }}</h3>
+        {% if f.title %}<p class="ftitle">{{ f.title }}</p>{% endif %}
         <p>{{ f.bio }}</p>
       </div>
       {% endfor %}

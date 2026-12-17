@@ -8,18 +8,18 @@ gets:
     body: "Once onboarded, interns help run the organization, not just learn from it."
 partnerKicker: "For partners"
 partnerHeading: "Work with us"
-partnerBody: "[Founders: write a short pitch for future partners here. Who would you like to work with, and what could you do together?]"
-partnerButton: "Get in touch"
+partnerBody: "We are open to working with journals, labs, schools, and community organizations that want research made readable for the people it affects. Tell us what you have in mind."
+partnerButton: "Tell us your idea"
 layout: base.njk
 permalink: /get-involved/
 title: "Get Involved"
 description: "Internships and mentorship at The UnknownNow: what the program is, what interns do, and how to apply."
 heroEyebrow: "Get Involved"
 heroTitle: "Learn by doing the work."
-heroLede: "Our internship program isn't observation from the sidelines. Interns are mentored directly by our founders — and help run the organization once they're onboarded."
+heroLede: "Interns are mentored directly by our founders, and they help run the organization once they are onboarded."
 howKicker: "How it works"
-howHeading: "The mentorship model"
-howBody: "Each cohort works closely with our two founders, learning the org's research, writing, and operations processes firsthand. As interns ramp up, they take on real ownership — from co-authoring literature reviews to helping shape new initiatives."
+howHeading: "What the work looks like"
+howBody: "Each cohort learns the organization's research, writing, and operations processes firsthand. As interns ramp up, they move from supporting work to co-authoring literature reviews and helping shape new initiatives."
 rolesKicker: "What interns do"
 rolesHeading: "Current roles"
 roles:
@@ -41,7 +41,7 @@ applyBody: "Interested in joining the next cohort? Send us a short note through 
     <h1>{{ heroTitle }}</h1>
     <p class="lede">{{ heroLede }}</p>
     <div class="hero-actions">
-      <a class="btn btn-primary" href="/contact/">Apply now</a>
+      <a class="btn btn-primary" href="/contact/?topic=Joining+the+cohort">Apply now</a>
     </div>
   </div>
 </section>
@@ -53,6 +53,7 @@ applyBody: "Interested in joining the next cohort? Send us a short note through 
       <h2>{{ howHeading }}</h2>
     </div>
     <p>{{ howBody }}</p>
+    {% include "fig-steps.njk" %}
   </div>
 </section>
 
@@ -65,25 +66,9 @@ applyBody: "Interested in joining the next cohort? Send us a short note through 
     <div class="card-grid">
       {% for r in roles %}
       <div class="card">
+        {% if "writing" in r.title %}{% include "ic-pencil.njk" %}{% elif "design" in r.title %}{% include "ic-layout.njk" %}{% elif "Outreach" in r.title %}{% include "ic-megaphone.njk" %}{% elif "Operations" in r.title %}{% include "ic-check.njk" %}{% endif %}
         <h3>{{ r.title }}</h3>
         <p>{{ r.body }}</p>
-      </div>
-      {% endfor %}
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="container">
-    <div class="section-head">
-      <p class="kicker">{{ getsKicker }}</p>
-      <h2>{{ getsHeading }}</h2>
-    </div>
-    <div class="card-grid">
-      {% for g in gets %}
-      <div class="card">
-        <h3>{{ g.title }}</h3>
-        <p>{{ g.body }}</p>
       </div>
       {% endfor %}
     </div>
@@ -97,7 +82,7 @@ applyBody: "Interested in joining the next cohort? Send us a short note through 
       <h2>{{ applyHeading }}</h2>
     </div>
     <p>{{ applyBody }}</p>
-    <a class="btn btn-secondary" href="/contact/">Get in touch →</a>
+    <a class="btn btn-secondary" href="/contact/">Ask us a question →</a>
   </div>
 </section>
 

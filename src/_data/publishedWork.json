@@ -6,7 +6,9 @@
       "name": "Intersect: The Stanford Journal of Science, Technology, and Society",
       "body": "Our article \"The Relationship Between Brain Connectivity and New Learnt Skills Based On Cognitive Function Across Different Groups\" appeared in this undergraduate journal.",
       "link": "https://ojs.stanford.edu/ojs/index.php/intersect/article/view/3393/1714",
-      "linkText": "Read the article"
+      "linkText": "Read the article",
+      "siteLink": "/research/brain-connectivity-new-learnt-skills/",
+      "siteLinkText": "Read it on our site"
     },
     {
       "tag": "live",
@@ -14,7 +16,10 @@
       "name": "Research Archive of Rising Scholars",
       "body": "Our preprint \"The Relationship Between Adolescents' Coping Mechanisms and Behavioral Brain Functions Under Academic Stress\" was posted to this open-access preprint archive on January 14, 2025. The archive does not peer-review preprints.",
       "link": "https://research-archive.org/index.php/rars/preprint/view/2181/version/2331",
-      "linkText": "View the preprint"
+      "linkText": "View the preprint",
+      "year": "2025",
+      "siteLink": "/projects/",
+      "siteLinkText": "See the project on our site"
     }
   ]
 }
