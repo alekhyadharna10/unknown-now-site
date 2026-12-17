@@ -11,7 +11,7 @@ imageAlt: "Grid of small scientific diagrams showing neurons with competing inpu
 tags: research
 permalink: /research/activity-dependent-competition-cortical-modules/
 ---
-*Akshaya Ganji, Adlai E. Stevenson High School ([The UnknownNow](https://www.instagram.com/the.unknownnow/))*
+*Akshaya Ganji, Adlai E. Stevenson High School ([The Unknown Now](https://www.instagram.com/the.unknownnow/))*
 
 Source: [Frontiers in Neural Circuits](https://www.frontiersin.org/articles/10.3389/fncir.2021.728832/full)
 

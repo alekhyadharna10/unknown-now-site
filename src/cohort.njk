@@ -2,7 +2,7 @@
 layout: base.njk
 permalink: /cohort/
 title: "Cohort 2026"
-description: "Meet the interns and mentors of The UnknownNow."
+description: "Meet the interns and mentors of The Unknown Now."
 ---
 {% set internList = (collections.interns | sort(false, false, "data.name")) if collections.interns else [] %}
 {% set mentorList = (collections.mentors | sort(false, false, "data.order")) if collections.mentors else [] %}

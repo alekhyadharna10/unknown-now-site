@@ -11,7 +11,7 @@ imageAlt: "Research poster titled 'The Relationship Between Brain Connectivity a
 tags: research
 permalink: /research/brain-connectivity-new-learnt-skills/
 ---
-*The UnknownNow is in proud collaboration with AstraStem*
+*The Unknown Now is in proud collaboration with AstraStem*
 
 *This article also appears in [Intersect: The Stanford Journal of Science, Technology, and Society](https://ojs.stanford.edu/ojs/index.php/intersect/article/view/3393/1714).*
 

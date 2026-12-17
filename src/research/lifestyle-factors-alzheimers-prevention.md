@@ -12,7 +12,7 @@ tags: research
 permalink: /research/lifestyle-factors-alzheimers-prevention/
 ---
 
-Aamuktha Yalamanchili, The UnknownNow
+Aamuktha Yalamanchili, The Unknown Now
 
 Image: <a href="https://pixabay.com/illustrations/memory-loss-erase-alzheimer-brain-4894438/">pixabay.com</a>
 

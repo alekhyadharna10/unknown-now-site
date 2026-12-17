@@ -11,7 +11,7 @@ imageAlt: "Close-up of a machine lit in blue-green light, with fine strands of m
 tags: research
 permalink: /research/bioengineered-brain-tissue-therapy-research/
 ---
-*By: Aamuktha Yalamanchili, The UnknownNow*
+*By: Aamuktha Yalamanchili, The Unknown Now*
 
 Link: [Pixabay](https://pixabay.com/photos/engineer-engineering-mechanical-4915809/)
 

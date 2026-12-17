@@ -11,7 +11,7 @@ imageAlt: "Diagram of gut-brain communication: arrows run from the gut up to the
 tags: research
 permalink: /research/probiotic-prebiotic-gut-microbiome-neurodegenerative-diseases/
 ---
-*Akshaya Ganji, Co-Founder, The UnknownNow*
+*Akshaya Ganji, Co-Founder, The Unknown Now*
 
 ## Introduction
 

@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ title }} | The UnknownNow</title>
-<meta name="description" content="{{ description or summary or 'Student-run neuroscience communication from The UnknownNow.' }}">
+<title>{{ title }} | The Unknown Now</title>
+<meta name="description" content="{{ description or summary or 'Student-run neuroscience communication from The Unknown Now.' }}">
 
 <!-- OGMETA START -->
-<meta property="og:site_name" content="The UnknownNow">
+<meta property="og:site_name" content="The Unknown Now">
 <meta property="og:type" content="website">
-<meta property="og:title" content="{{ title }} | The UnknownNow">
-<meta property="og:description" content="{{ description or summary or 'Student-run neuroscience communication from The UnknownNow.' }}">
+<meta property="og:title" content="{{ title }} | The Unknown Now">
+<meta property="og:description" content="{{ description or summary or 'Student-run neuroscience communication from The Unknown Now.' }}">
 <meta property="og:url" content="https://the-unknown-now.netlify.app{{ page.url }}">
 <meta property="og:image" content="https://the-unknown-now.netlify.app{{ image or '/assets/images/logo.jpeg' }}">
 <meta name="twitter:card" content="summary">
@@ -28,7 +28,7 @@
       {% if site.logo %}
       <img class="logo-img" src="{{ site.logo }}" alt="{{ site.logoAlt }}">
       {% endif %}
-      <span class="wordmark-text">The Unknown<span class="accent">Now</span></span>
+      <span class="wordmark-text">The Unknown <span class="accent">Now</span></span>
     </a>
     <nav class="site-nav" aria-label="Primary">
       <a href="/about/" {% if page.url == "/about/" %}aria-current="page"{% endif %}>About</a>
@@ -59,8 +59,9 @@
 
 <footer class="site-footer">
   <div class="container">
-    <p>© 2026 The UnknownNow</p>
+    <p>© 2026 The Unknown Now</p>
     <div class="footer-links">
+      <a href="/special-thanks/">Special Thanks</a>
       <a href="/contact/">Contact</a>
       <a href="/get-involved/">Get Involved</a>
     </div>
